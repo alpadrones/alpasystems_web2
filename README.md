@@ -1,7 +1,4 @@
-# ALPA Systems — Paquete listo para Vercel
-- **Framework Preset:** Other
-- **Build Command:** *(vacío)*
-- **Output Directory:** *(vacío)*
-- **Root Directory:** `/`
-
-Sube estos archivos a GitHub (raíz del repo) y luego importa el repo en Vercel.
+# ALPA Systems — Multi‑página con pestaña INICIO (Vercel)
+- Menú: Inicio | Tecnología | Aplicaciones | Contacto
+- Diseño verde/negro, sin selector de tema
+- Vercel: Preset **Other**, Build/Output en blanco, Root `/`
